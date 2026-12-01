@@ -1551,17 +1551,32 @@
   },
   {
     "date":"2026-12-01 00:00:00",
-    "ozone_column":350.0,
-    "uv_index":2.0
+    "ozone_column":330.9,
+    "uv_index":2.1
   },
   {
     "date":"2026-12-02 00:00:00",
-    "ozone_column":304.3,
-    "uv_index":2.3
+    "ozone_column":299.8,
+    "uv_index":2.4
   },
   {
     "date":"2026-12-03 00:00:00",
-    "ozone_column":293.3,
+    "ozone_column":290.8,
     "uv_index":2.4
+  },
+  {
+    "date":"2026-12-04 00:00:00",
+    "ozone_column":329.5,
+    "uv_index":2.1
+  },
+  {
+    "date":"2026-12-05 00:00:00",
+    "ozone_column":285.8,
+    "uv_index":2.4
+  },
+  {
+    "date":"2026-12-06 00:00:00",
+    "ozone_column":305.3,
+    "uv_index":2.2
   }
 ]
