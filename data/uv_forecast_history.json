@@ -1580,18 +1580,23 @@
     "ozone_column":346.8
   },
   {
-    "uv_index":2.0,
+    "uv_index":1.9,
     "date":"2026-12-07 00:00:00",
-    "ozone_column":339.8
+    "ozone_column":343.9
   },
   {
     "uv_index":2.0,
     "date":"2026-12-08 00:00:00",
-    "ozone_column":332.4
+    "ozone_column":331.6
   },
   {
-    "uv_index":2.1,
+    "uv_index":2.0,
     "date":"2026-12-09 00:00:00",
-    "ozone_column":319.1
+    "ozone_column":331.4
+  },
+  {
+    "uv_index":2.2,
+    "date":"2026-12-10 00:00:00",
+    "ozone_column":308.3
   }
 ]
